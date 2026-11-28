@@ -1,6 +1,7 @@
 {
-  "version": "1.1.0",
-  "build": 2,
-  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/latest/download/zyvolt-dg-control.apk",
-  "notes": "ZYVOLT DG CONTROL v1.0.0"
+  "build": 3,
+  "version": "1.2.0",
+  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v1.2.0/zyvolt-dg-control.apk",
+  "notes": "Encrypted password storage, BLE pairing & settings sync fixes, and security hardening.",
+  "force": false
 }
