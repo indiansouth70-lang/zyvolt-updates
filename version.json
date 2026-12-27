@@ -1,7 +1,7 @@
 {
-  "build": 4,
-  "version": "1.3.0",
-  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v1.3.0/app-release.apk",
-  "notes": "New professional Dark & Light UI, faster startup, fixed BLE reconnect & settings bugs.",
+  "build": 8,
+  "version": "2.1.0",
+  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v2.1.0/app-release.apk",
+  "notes": "Bright unified opening, Nearby Devices & Bluetooth permission setup, exact name + password pairing, haptic feedback, 1.2s press-and-hold Start/Stop, live telemetry watchdog, contactor interlock & confirmations, settings validation & auto-lock, and optional biometric App Lock.",
   "force": false
 }
