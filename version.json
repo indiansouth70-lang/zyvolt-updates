@@ -1,7 +1,8 @@
 {
-  "build": 9,
-  "version": "2.1.1",
-  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v2.1.1/app-release.apk",
-  "notes": "3-way OFF | Manual | Auto AMF mode switch with OFF confirmation, System Off banner, and Manual safe default matching updated ESP32 firmware.",
+  "build": 10,
+  "version": "2.1.2",
+  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v2.1.2/app-release.apk",
+  "sha256": "1f14c4d5856a35ab40d1c165edcfd9f0d85a7f53fb87ec7acae9a965bcb23cd3",
+  "notes": "Security Pack: HMAC-SHA256 challenge-response BLE pairing, OTA SHA-256 checksum & redirect verification, pre-pair RX isolation, mandatory PIN for counter resets, encrypted App Lock storage with privacy shield & FLAG_SECURE. Flash the updated hardened ESP32 code before connecting.",
   "force": false
 }
