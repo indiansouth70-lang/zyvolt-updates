@@ -1,7 +1,7 @@
 {
-  "build": 8,
-  "version": "2.1.0",
-  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v2.1.0/app-release.apk",
-  "notes": "Bright unified opening, Nearby Devices & Bluetooth permission setup, exact name + password pairing, haptic feedback, 1.2s press-and-hold Start/Stop, live telemetry watchdog, contactor interlock & confirmations, settings validation & auto-lock, and optional biometric App Lock.",
+  "build": 9,
+  "version": "2.1.1",
+  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v2.1.1/app-release.apk",
+  "notes": "Full ESP32 20x4 firmware compatibility: AUTH password login, CMD:START/CMD:STOP/CMD:RESET commands, 3-way OFF/Auto/Manual switch, live K1/K2 contactor interlock status, bright opening, permissions, haptics, safety suite, and optional biometric App Lock.",
   "force": false
 }
