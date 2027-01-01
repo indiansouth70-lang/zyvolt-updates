@@ -1,8 +1,8 @@
 {
-  "build": 12,
-  "version": "2.1.4",
-  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v2.1.4/app-release.apk",
-  "sha256": "7a99b897e44e721a78444090153b58627fb76c18ec5e2297a1510304428d2a2e",
-  "notes": "Premium UI Upgrade: Stronger visual hierarchy, strict 8pt grid system, only 4 font sizes (12/14/20/40), layered frosted glass surfaces, and live state-tinted ambient lighting.",
+  "build": 13,
+  "version": "2.1.5",
+  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v2.1.5/app-release.apk",
+  "sha256": "d6176de7d68d958966bd780296d1ad41ff8d8e81b534aea7a27a9640f577b9c8",
+  "notes": "Performance Fix: Eliminated lag and scroll jitter by removing expensive BackdropFilter blur passes, adding RepaintBoundary caching on ambient light & animations, and pausing idle animations.",
   "force": false
 }
