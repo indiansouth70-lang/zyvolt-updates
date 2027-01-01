@@ -1,8 +1,8 @@
 {
-  "build": 11,
-  "version": "2.1.3",
-  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v2.1.3/app-release.apk",
-  "sha256": "4e17984c2ac348f10c34c7a90cd9837cb3c0637cbdac7c997984178470712d71",
-  "notes": "UI Polish: Unified concentric corner radii (16/12/8/4px), refined matte palette, Inter typography, cleaner hardware stage without neon floor ripple/glow, and tightened microcopy.",
+  "build": 12,
+  "version": "2.1.4",
+  "apk_url": "https://github.com/indiansouth70-lang/zyvolt-updates/releases/download/v2.1.4/app-release.apk",
+  "sha256": "7a99b897e44e721a78444090153b58627fb76c18ec5e2297a1510304428d2a2e",
+  "notes": "Premium UI Upgrade: Stronger visual hierarchy, strict 8pt grid system, only 4 font sizes (12/14/20/40), layered frosted glass surfaces, and live state-tinted ambient lighting.",
   "force": false
 }
